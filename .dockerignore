@@ -1,0 +1,15 @@
+# ⚡ Bolt: Performance Optimization
+# Exclude unnecessary files from the Docker build context to reduce data transfer size
+# and improve build performance.
+
+# Metadata and Agent instructions
+.git
+.jules
+.Jules
+
+# Documentation
+README.md
+
+# OS generated files
+.DS_Store
+Thumbs.db
