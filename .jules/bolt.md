@@ -1,0 +1,3 @@
+## 2026-06-01 - [Preventative Build Context Optimization]
+**Learning:** In repositories dedicated to Dockerfiles, the build context size is a hidden performance killer. Even before source code is added, the `.git` directory alone can account for >80% of the initial context size. As the project grows, including `node_modules` or build artifacts in the context can bloat it by hundreds of megabytes, causing significant delays in every build.
+**Action:** Proactively implement a comprehensive `.dockerignore` file. This is not "premature optimization" but establishing a performant foundation that ensures builds remain fast from day one.
