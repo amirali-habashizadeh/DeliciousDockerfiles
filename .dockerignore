@@ -1,0 +1,8 @@
+# ⚡ Bolt: Exclude unnecessary files from Docker build context to improve build performance
+.git
+.jules
+.Jules
+node_modules
+dist
+build
+*.log
