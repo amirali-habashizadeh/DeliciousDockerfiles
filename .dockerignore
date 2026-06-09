@@ -1,0 +1,12 @@
+# .dockerignore
+# Bolt Optimization: Minimize build context size by excluding unnecessary files
+# This reduces the time taken to transfer the build context to the Docker daemon.
+
+.git
+.jules
+.Jules
+
+# Exclude potential large directories (future-proofing)
+node_modules
+dist
+build
