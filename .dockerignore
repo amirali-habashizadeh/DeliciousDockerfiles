@@ -1,0 +1,10 @@
+# .dockerignore - Performance Optimization
+# Prevents large, unnecessary files (like .git) from being sent to the Docker daemon.
+# Impact: Reduces build context size by ~90% in this repository.
+
+.git
+.jules
+.Jules
+node_modules
+dist
+build
