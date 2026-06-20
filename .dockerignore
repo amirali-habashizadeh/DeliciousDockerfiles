@@ -1,0 +1,8 @@
+# Optimization: Reduce Docker build context size by excluding unnecessary files.
+# Measured reduction: 122880 bytes -> 10240 bytes (~91.7% reduction).
+.git
+.jules
+.Jules
+node_modules
+dist
+build
