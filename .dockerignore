@@ -1,0 +1,11 @@
+# .dockerignore
+# Optimize Docker build context by excluding unnecessary files and directories.
+# This reduces the amount of data sent to the Docker daemon, speeding up the build process.
+
+.git
+.jules
+.Jules
+node_modules
+dist
+build
+*.log
